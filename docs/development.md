@@ -17,8 +17,8 @@ Use an installed `/usr/bin/chromium` or set `CHROMIUM_PATH` on distributions uns
 
 The integration suite builds and tests both distribution images:
 
-- `outline-1.12.0`: prepatched official Outline, retaining its runtime user, entrypoint, command, and healthcheck. Checks verify the patch is already in the image and the running service needs no patch mount.
-- `patcher-1.12.0`: offline installer plus the official Outline image and startup hook. Checks cover publisher permissions, idempotency, integrity checks, and interrupted-install recovery.
+- `outline-1.13.0`: prepatched official Outline, retaining its runtime user, entrypoint, command, and healthcheck. Checks verify the patch is already in the image and the running service needs no patch mount.
+- `patcher-1.13.0`: offline installer plus the official Outline image and startup hook. Checks cover publisher permissions, idempotency, integrity checks, and interrupted-install recovery.
 
 Each method starts an isolated Outline stack from a source-free deployment directory, then checks authorization, linked print views, browser rendering, native print invocation, customizable PDF printing, and rollback to the official image. Browser-generated PDFs are test artifacts only. Evidence is saved under `tmp/integration-check.*/` and `output/print/`.
 

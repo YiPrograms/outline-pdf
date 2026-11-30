@@ -38,7 +38,7 @@ LABEL org.opencontainers.image.source="https://github.com/YiPrograms/outline-pdf
 ENTRYPOINT ["node", "/usr/local/bin/start-patch.mjs"]
 
 # Keep the official runtime user, entrypoint, command and healthcheck.
-FROM docker.getoutline.com/outlinewiki/outline@sha256:25d6a2ced2f1f0cf03c09abd776d87ba31941ed96d3a99992aa84b3bd0afc074 AS outline
+FROM docker.getoutline.com/outlinewiki/outline@sha256:4583bb244dbb4464d8a632c75044d3b2f9fe44382b6a4b84d97995f473b823e4 AS outline
 COPY --from=build --chown=nodejs:nodejs /app/patch-package /tmp/outline-pdf
 COPY --from=build /app/licenses /opt/outline-pdf-notices/licenses
 COPY LICENSE THIRD_PARTY_NOTICES.md /opt/outline-pdf-notices/

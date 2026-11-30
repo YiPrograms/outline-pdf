@@ -4,13 +4,13 @@ Both distribution images use the same patch package and print implementation. Th
 
 ## Method A: prepatched Outline image
 
-`ghcr.io/yiprograms/outline-pdf:outline-1.12.0` derives from the pinned official Outline image. During the image build, the installer validates the integration points and applies the patch. An incompatible upstream build fails before an image can be released.
+`ghcr.io/yiprograms/outline-pdf:outline-1.13.0` derives from the pinned official Outline image. During the image build, the installer validates the integration points and applies the patch. An incompatible upstream build fails before an image can be released.
 
 The resulting image inherits the official runtime user, entrypoint, command, and healthcheck. It needs no startup hook, installer service, or shared patch mount. The build removes the temporary patch package; dependency notices are included under `/opt/outline-pdf-notices`. The patch state records the installed package and file hashes.
 
 ## Method B: startup patcher image
 
-`ghcr.io/yiprograms/outline-pdf:patcher-1.12.0` contains the patch package and its publisher, without Outline's application build. The `outline-print` container publishes the package to a shared bind mount, then exits. It runs without network access and drops root before writing the package. Official Outline mounts the package read-only, applies it at startup, and starts through its official entrypoint.
+`ghcr.io/yiprograms/outline-pdf:patcher-1.13.0` contains the patch package and its publisher, without Outline's application build. The `outline-print` container publishes the package to a shared bind mount, then exits. It runs without network access and drops root before writing the package. Official Outline mounts the package read-only, applies it at startup, and starts through its official entrypoint.
 
 The installer validates all integration points before writing, recovers interrupted changes, and checks installed packages on restart. Recreating Outline from its official image without the hook restores its original files.
 

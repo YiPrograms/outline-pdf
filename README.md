@@ -6,7 +6,7 @@ Print Outline documents and collections from one page, with linked tables of con
 - Outline’s native rendering in a light theme.
 - Optional tables of contents and comments.
 
-Supports **Outline 1.12.0** on **Linux x86-64**, with Docker Compose v2 and an existing Outline deployment.
+Supports **Outline 1.13.0** on **Linux x86-64**, with Docker Compose v2 and an existing Outline deployment.
 
 ## Deployment
 
@@ -14,8 +14,8 @@ Choose one method:
 
 | Method                 | Image                                           | Setup                                                           |
 | ---------------------- | ----------------------------------------------- | --------------------------------------------------------------- |
-| **Prepatched Outline** | `ghcr.io/yiprograms/outline-pdf:outline-1.12.0` | Replace the Outline image.                                      |
-| **Startup patcher**    | `ghcr.io/yiprograms/outline-pdf:patcher-1.12.0` | Keep the official Outline image and apply the patch at startup. |
+| **Prepatched Outline** | `ghcr.io/yiprograms/outline-pdf:outline-1.13.0` | Replace the Outline image.                                      |
+| **Startup patcher**    | `ghcr.io/yiprograms/outline-pdf:patcher-1.13.0` | Keep the official Outline image and apply the patch at startup. |
 
 ### Prepatched Outline
 
@@ -24,7 +24,7 @@ Update the `outline` service in your Compose file:
 ```yaml
 services:
   outline:
-    image: ghcr.io/yiprograms/outline-pdf:outline-1.12.0
+    image: ghcr.io/yiprograms/outline-pdf:outline-1.13.0
     environment:
       ADVANCED_PRINT_ENABLED: "true"
 ```
@@ -41,7 +41,7 @@ docker compose up -d outline
 Download the Compose override into your deployment directory:
 
 ```sh
-curl -fL https://github.com/YiPrograms/outline-pdf/releases/download/v1.12.0/compose.print.yaml -o compose.print.yaml
+curl -fL https://github.com/YiPrograms/outline-pdf/releases/download/v1.13.0/compose.print.yaml -o compose.print.yaml
 docker compose -f compose.yaml -f compose.print.yaml up -d
 docker compose -f compose.yaml -f compose.print.yaml ps -a
 ```

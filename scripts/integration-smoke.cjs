@@ -43,7 +43,7 @@ async function wait(user, id, state = "complete") {
   throw new Error("Background export did not finish");
 }
 async function main() {
-  assert.equal(native("./package.json").version, "1.12.0");
+  assert.equal(native("./package.json").version, "1.13.0");
   await sequelize.authenticate();
   const fixture = JSON.parse(
     await fs.readFile("/tmp/print-fixture.json", "utf8"),

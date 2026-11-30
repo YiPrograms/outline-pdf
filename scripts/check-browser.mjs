@@ -64,8 +64,7 @@ try {
       .click({ timeout: 30000 });
     await page.getByRole("menuitem", { name: "Export", exact: true }).hover();
     const item = page.getByRole("menuitem", {
-      name: "Print to PDF…",
-      exact: true,
+      name: /^Print to PDF…(?:\s+\.pdf)?$/,
     });
     await item.focus();
     await item.press("Enter");

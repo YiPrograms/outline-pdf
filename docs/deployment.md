@@ -1,11 +1,11 @@
 # Deployment
 
-Start with the [deployment instructions](../README.md#deployment) and an existing Outline deployment. Releases provide two mutually exclusive methods for Outline 1.12.0 on Linux x86-64:
+Start with the [deployment instructions](../README.md#deployment) and an existing Outline deployment. Releases provide two mutually exclusive methods for Outline 1.13.0 on Linux x86-64:
 
 | Method                                   | Image                                           | Release file           |
 | ---------------------------------------- | ----------------------------------------------- | ---------------------- |
-| A: prepatched Outline                    | `ghcr.io/yiprograms/outline-pdf:outline-1.12.0` | `compose.outline.yaml` |
-| B: startup patcher with official Outline | `ghcr.io/yiprograms/outline-pdf:patcher-1.12.0` | `compose.print.yaml`   |
+| A: prepatched Outline                    | `ghcr.io/yiprograms/outline-pdf:outline-1.13.0` | `compose.outline.yaml` |
+| B: startup patcher with official Outline | `ghcr.io/yiprograms/outline-pdf:patcher-1.13.0` | `compose.print.yaml`   |
 
 Both release overrides pin image digests. Use one method per deployment.
 
@@ -18,7 +18,7 @@ Use `compose.outline.yaml` with your existing Compose file, or change the applic
 ```yaml
 services:
   outline:
-    image: ghcr.io/yiprograms/outline-pdf:outline-1.12.0
+    image: ghcr.io/yiprograms/outline-pdf:outline-1.13.0
     environment:
       ADVANCED_PRINT_ENABLED: "true"
 ```

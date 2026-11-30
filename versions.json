@@ -4,8 +4,8 @@
     "platforms": ["linux/amd64"]
   },
   "outline": {
-    "tag": "v1.12.0",
-    "commit": "09f11188b87b0220fa318dfa6fdd0fa9772195dd",
-    "image": "docker.getoutline.com/outlinewiki/outline@sha256:25d6a2ced2f1f0cf03c09abd776d87ba31941ed96d3a99992aa84b3bd0afc074"
+    "tag": "v1.13.0",
+    "commit": "f1f5fd364842916af8c4996c75ee3bed3b30aad4",
+    "image": "docker.getoutline.com/outlinewiki/outline@sha256:4583bb244dbb4464d8a632c75044d3b2f9fe44382b6a4b84d97995f473b823e4"
   }
 }

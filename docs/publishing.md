@@ -4,8 +4,8 @@ Release versions match the supported Outline version in `versions.json`, `packag
 
 | Image                                           | Purpose                                                              | Build target |
 | ----------------------------------------------- | -------------------------------------------------------------------- | ------------ |
-| `ghcr.io/yiprograms/outline-pdf:outline-1.12.0` | Complete Outline application, patched at build time                  | `outline`    |
-| `ghcr.io/yiprograms/outline-pdf:patcher-1.12.0` | Offline, one-shot patch publisher for an official Outline deployment | `patcher`    |
+| `ghcr.io/yiprograms/outline-pdf:outline-1.13.0` | Complete Outline application, patched at build time                  | `outline`    |
+| `ghcr.io/yiprograms/outline-pdf:patcher-1.13.0` | Offline, one-shot patch publisher for an official Outline deployment | `patcher`    |
 
 ## Build and validation
 
@@ -23,7 +23,7 @@ The official Outline digest in `deploy/patch.Dockerfile` and `deploy/compose.tes
 
 ## Publishing
 
-Create a GitHub release such as `v1.12.0` to run **Publish images and Compose release**. The workflow tests both images before pushing either, records both digests, verifies anonymous access to both tags, and attaches:
+Create a GitHub release such as `v1.13.0` to run **Publish images and Compose release**. The workflow tests both images before pushing either, records both digests, verifies anonymous access to both tags, and attaches:
 
 - `compose.outline.yaml`: digest-pinned prepatched Outline deployment.
 - `compose.print.yaml`: digest-pinned startup patcher deployment, with a distinct patch directory per build.

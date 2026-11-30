@@ -6,13 +6,13 @@ services:
     environment:
       ADVANCED_PRINT_ENABLED: "true"
     volumes:
-      - ./data/outline-print/patches/1.12.0:/opt/outline-pdf:ro
+      - ./data/outline-print/patches/1.13.0:/opt/outline-pdf:ro
     depends_on:
       outline-print: { condition: service_completed_successfully }
   outline-print:
-    image: ghcr.io/yiprograms/outline-pdf:patcher-1.12.0
+    image: ghcr.io/yiprograms/outline-pdf:patcher-1.13.0
     volumes:
-      - ./data/outline-print/patches/1.12.0:/patches
+      - ./data/outline-print/patches/1.13.0:/patches
     network_mode: none
     mem_limit: 128m
     restart: "no"
